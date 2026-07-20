@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/afb1cbab7d2942348918912059e1d5bf/artifacts
+end_time: 1784299131937
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: afb1cbab7d2942348918912059e1d5bf
+run_name: silent-stork-48
+run_uuid: afb1cbab7d2942348918912059e1d5bf
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784299119906
+status: 3
+tags: []
+user_id: lenovo

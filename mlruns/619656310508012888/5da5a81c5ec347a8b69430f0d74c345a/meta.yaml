@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/619656310508012888/5da5a81c5ec347a8b69430f0d74c345a/artifacts
+end_time: 1784534438700
+entry_point_name: ''
+experiment_id: '619656310508012888'
+lifecycle_stage: active
+run_id: 5da5a81c5ec347a8b69430f0d74c345a
+run_name: rambunctious-gnu-428
+run_uuid: 5da5a81c5ec347a8b69430f0d74c345a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784534360071
+status: 3
+tags: []
+user_id: lenovo

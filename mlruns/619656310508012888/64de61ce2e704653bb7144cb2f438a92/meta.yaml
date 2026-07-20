@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/619656310508012888/64de61ce2e704653bb7144cb2f438a92/artifacts
+end_time: 1784301584667
+entry_point_name: ''
+experiment_id: '619656310508012888'
+lifecycle_stage: active
+run_id: 64de61ce2e704653bb7144cb2f438a92
+run_name: entertaining-yak-526
+run_uuid: 64de61ce2e704653bb7144cb2f438a92
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784301530048
+status: 3
+tags: []
+user_id: lenovo

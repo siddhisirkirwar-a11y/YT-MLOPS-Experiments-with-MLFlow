@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/619656310508012888/f5a38175075648dfa22290254a5419ef/artifacts
+end_time: 1784299662215
+entry_point_name: ''
+experiment_id: '619656310508012888'
+lifecycle_stage: active
+run_id: f5a38175075648dfa22290254a5419ef
+run_name: handsome-bat-223
+run_uuid: f5a38175075648dfa22290254a5419ef
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784299653291
+status: 3
+tags: []
+user_id: lenovo

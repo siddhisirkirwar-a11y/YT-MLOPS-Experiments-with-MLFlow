@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/ab02b9f72d02426e8b0b5072296c2a66/artifacts
+end_time: 1784296673895
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: ab02b9f72d02426e8b0b5072296c2a66
+run_name: polite-trout-32
+run_uuid: ab02b9f72d02426e8b0b5072296c2a66
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784296671793
+status: 3
+tags: []
+user_id: lenovo

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/eabd28d0fedc48cb825d9101a2493e19/artifacts
+end_time: 1784296831080
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: eabd28d0fedc48cb825d9101a2493e19
+run_name: treasured-bear-116
+run_uuid: eabd28d0fedc48cb825d9101a2493e19
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1784296829697
+status: 3
+tags: []
+user_id: lenovo
